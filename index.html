@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <title>Paint</title>
+    <style>
+      .size1 {
+        width: 20px;
+        height: 20px;
+        border: 1px solid black;
+        border-radius: 50%;
+      }
+      .size2 {
+        width: 30px;
+        height: 30px;
+        border: 1px solid black;
+        border-radius: 50%;
+      }
+      .size3 {
+        width: 40px;
+        height: 40px;
+        border: 1px solid black;
+        border-radius: 50%;
+      }
+      .size4 {
+        width: 50px;
+        height: 50px;
+        border: 1px solid black;
+        border-radius: 50%;
+      }
+      .colors {
+        width: 40px;
+        height: 40px;
+        border: 1px solid black;
+        border-radius: 50%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container shadow m-auto mt-5 p-5">
+      <div class="row shadow p-3">
+        <div class="col-lg-6 d-flex gap-2 align-items-center">
+          <div class="size size1"></div>
+          <div class="size size2"></div>
+          <div class="size size3"></div>
+          <div class="size size4"></div>
+        </div>
+        <div
+          class="col-lg-6 d-flex gap-2 align-items-center justify-content-end"
+        >
+          <div class="colors colors1"></div>
+          <div class="colors colors2"></div>
+          <div class="colors colors3"></div>
+          <div class="colors colors4"></div>
+        </div>
+      </div>
+
+      <!-- canvas -->
+      <div class="row shadow mt-4" style="height: 300px">
+        <div class="col-lg-12 shadow"></div>
+      </div>
+    </div>
+
+    <script>
+      let size = document.querySelectorAll(".size");
+      console.log(size);
+    </script>
+  </body>
+</html>
